@@ -1,13 +1,9 @@
-<img src="studio-mark.webp" alt="Cwispy Labs studio mark" width="96" height="96">
+![Cwispy Labs](wordmark.webp)
 
-# Cwispy Labs
+## An independent software studio in Edmonton
 
-**An independent software studio for small experiments and playful ideas.**
+I start with small questions about how everyday software could be more useful or more fun. I build a rough version, try it in real life, and keep working on the ideas I find myself coming back to.
 
-I build prototypes to see what could make everyday software more useful or more fun. I try the rough version myself and keep working on the ideas I want to come back to.
+When an experiment is ready for other people to try, I’ll share it here.
 
-## What you’ll find here
-
-This is where I’ll share experiments when they’re ready for other people to try.
-
-Based in Edmonton, Alberta. Run by [Sameer Pasha](https://github.com/sampasha).
+[Sameer Pasha](https://github.com/sampasha) · Edmonton, Alberta
