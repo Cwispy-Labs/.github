@@ -1,6 +1,6 @@
-![Cwispy Labs](wordmark.webp)
+# Cwispy Labs
 
-## An independent software studio in Edmonton
+**An independent software studio in Edmonton.**
 
 I start with small questions about how everyday software could be more useful or more fun. I build a rough version, try it in real life, and keep working on the ideas I find myself coming back to.
 
