@@ -6,4 +6,4 @@ I start with small questions about how everyday software could be more useful or
 
 When an experiment is ready for other people to try, I’ll share it here.
 
-[Sameer Pasha](https://github.com/sampasha) · Edmonton, Alberta
+[Sameer Pasha](https://github.com/sampasha) · Edmonton, Alberta · [Studio wordmark](wordmark.webp)
