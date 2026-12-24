@@ -1,6 +1,6 @@
 # Cwispy Labs
 
-Cwispy Labs is an independent software studio for small apps and experiments. It’s where I take ideas from a first prototype to something I’d want to use every day.
+Cwispy Labs is my independent software studio for playful ideas and ongoing experiments. I build prototypes out of curiosity and keep tinkering with the ones I want to use every day.
 
 I’ll share projects here as they’re ready to try.
 
